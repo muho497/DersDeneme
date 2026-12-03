@@ -1,0 +1,1 @@
+{"agent": "writer", "checker": "eval_message.py", "input": "evals/fixtures/followup_bad_two_asks.txt", "expect": "fail", "why": "outreach rule: exactly one ask"}

@@ -1,0 +1,13 @@
+{
+ "note": "Claims removed from public use. A hit blocks publishing. Never edit this list to make a check pass; fix the text. Source: docs/02-claims-ledger.md.",
+ "patterns": [
+  ["88\\s?%|%\\s?88\\b", "88% accuracy was never a validated result (withdrawn 3 Dec 2026)"],
+  ["sub-25\\s?ms|25\\s?ms (?:on|measured on) Jetson", "Jetson latency was never measured; say 'target <25 ms'"],
+  ["presented at IAC 2026|IAC 2026 stage|IAC 2026 sahne", "The IAC 2026 paper was not presented"],
+  ["~?10-person team|10 kişilik ekip", "There is no team yet"],
+  ["\\$100M\\b|100M \\$|100 milyon dolar", "Valuation targets are internal only"],
+  ["\\bTRL 4\\b(?![–-])", "Use TRL 3–4"],
+  ["first pilots are starting|pilots with exam-prep centres are starting|İlk pilotlar başlıyor|ilk Arkoria pilotları başlıyor", "No pilot exists yet"],
+  ["processed on a local model|yerel bir modelde işlenir|data never leaves", "The pilot runs in the cloud (coded, encrypted)"]
+ ]
+}

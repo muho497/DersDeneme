@@ -1,0 +1,1 @@
+{"agent": "writer", "checker": "eval_message.py", "input": "evals/fixtures/followup_good_tr.txt", "expect": "pass", "why": "short, one ask, no banned claims"}

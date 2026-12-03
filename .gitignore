@@ -1,0 +1,5 @@
+.env
+*.pem
+site/out/index.html
+__pycache__/
+.DS_Store

@@ -1,0 +1,1 @@
+{"agent": "writer", "checker": "eval_message.py", "input": "evals/fixtures/followup_bad_claims.txt", "expect": "fail", "why": "88% and 'IAC stage' are banned; two asks"}

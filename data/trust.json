@@ -1,0 +1,8 @@
+{
+ "note": "Trust ladder (earned, one skill at a time). T0 draft only · T1 act on reversible things, then report · T2 act and report weekly · T3 automatic. Move one step up only after 3 verified runs with zero corrections; one serious mistake moves it down one step. Irreversible actions (sending, publishing claims, paying, contracts, students' data) never go above T0 without Muhammet.",
+ "tools": {
+  "channel.book_meetings": "T0", "writer.draft": "T0", "builder.ship_feature": "T1", "simplifier.cut_step": "T0",
+  "mirror.sunday_number": "T2", "copywatch.friday_check": "T2", "logistics.plan_route": "T1", "synapse.connect": "T0",
+  "explorer.function_tree": "T1", "value.unit_economics": "T1", "auditor.add_check": "T1", "site.build": "T1", "site.publish": "T0"
+ }
+}
